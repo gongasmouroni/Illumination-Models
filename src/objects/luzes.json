@@ -1,0 +1,71 @@
+
+{
+    "world_light": {
+        "trans": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+        },
+        "scale": {
+            "x": 0.1,
+            "y": 0.1,
+            "z": 0.1
+        },
+        "rotate": {
+            "x": 1,
+            "y": 0,
+            "z": 1
+        },
+        "rotate_speed": 1.0,
+        "ambient": [100, 21, 210],
+        "diffuse": [255, 255, 255],
+        "specular": [255, 255, 255],
+        "directional": false,
+        "active": true
+    },
+    "object_light": {
+        "trans": {
+            "x": -0.9,
+            "y": 0.2,
+            "z": -0.9
+        },
+        "scale": {
+            "x": 0.1,
+            "y": 0.1,
+            "z": 0.1
+        },
+        "rotate": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+        },
+        "rotate_speed": 0.5,
+        "ambient": [11, 21, 201],
+        "diffuse": [255, 50, 50],
+        "specular": [255, 255, 255],
+        "directional": false,
+        "active": true
+    },
+    "cam_light": {
+        "trans": {
+            "x": -2,
+            "y": 0,
+            "z": -3
+        },
+        "rotate": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+        },
+        "scale": {
+            "x": 0.1,
+            "y": 0.1,
+            "z": 0.1
+        },
+        "ambient": [0, 255, 0],
+        "diffuse": [2, 150, 240],
+        "specular": [255, 255, 255],
+        "directional": false,
+        "active": true
+    }
+}
